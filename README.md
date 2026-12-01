@@ -14,6 +14,7 @@ skill は「環境を取り替えても価値が変わらない知識」だけ�
 | `mycoding` | コーディングの原則。How・What・Why・Why not の書き分け |
 | `mygithub` | GitHub の PR・Issue・コードレビューの運用規範 |
 | `myskill` | skill を作る・直す・レビューするときの方法論 |
+| `mynotion` | Notion のページとデータベースの構成の規範 |
 
 ## 構造
 
