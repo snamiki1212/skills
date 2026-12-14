@@ -19,5 +19,5 @@ description: 日本語の文章を書く・推敲するときの文章規範。�
 
 - **新しく文章を書く**：formatting.md・composition.md・deslop.md を読む。
 - **複数ファイルからなる文書群を書く・ファイル分割を再編する**：structure.md も読む。
-- **既存の下書きをリライト・推敲する**：deslop.md を必ず読む。論証・構成に手を入れるなら composition.md も読む。
+- **既存の下書きをリライト・推敲する**：formatting.md・deslop.md を必ず読む。論証・構成に手を入れるなら composition.md も読む。
 - **表記だけ整える**：formatting.md のみ読む。
