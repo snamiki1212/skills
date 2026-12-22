@@ -61,12 +61,4 @@
 ```
 
 AI を介して GitHub に返信を投稿するときは、末尾に実行主体を追記する。
-使用した製品名とモデルの完全な名称を分かる範囲で明記する。
-モデル名は系列名へ丸めず、バージョン・バリアント・接尾辞を省略しない。
-
-```text
-Posted by Codex (GPT-5.6 Terra)
-```
-
-モデル名が分からない場合も製品名は省略しない。
-例: `Posted by Claude`。
+書き方は `references/creation-and-attribution.md` の「AI 操作の帰属」に従う。
