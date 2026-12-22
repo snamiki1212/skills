@@ -18,11 +18,12 @@ PR を作成する前に `git fetch origin main` を実行し、`git diff origin
 ユーザーから実装・修正などの作業を依頼され、変更をコミットして push できる状態になったら、PR をすぐに作成する。
 ユーザーは作業内容の確認を PR ベースで行うため、PR 作成の要否を確認するためだけに作業を止めない。
 
-PR または Issue を作成したら、ユーザーへの完了報告に番号だけを書かない。
-作成した PR・Issue の URL を Markdown link または URL として表示する。
+PR または Issue を作成・更新したら、ユーザーへの完了報告に番号だけを書かない。
+その PR・Issue の URL を、Markdown link に包まず生のまま表示する。
+Markdown link にすると表示上はリンクテキストしか残らず、ユーザーが URL を自分で引き直すことになるため。
 
 ```markdown
-作成しました: [PR #123](https://github.com/owner/repo/pull/123)
+作成しました: https://github.com/owner/repo/pull/123
 ```
 
 PR テンプレートがないなどの理由で PR 本文を自由入力し、AI を介して PR を作成するときは、本文の末尾に実行主体を追記する。
