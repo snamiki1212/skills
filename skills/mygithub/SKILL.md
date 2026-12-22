@@ -12,5 +12,3 @@ GitHub の PR・Issue・レビューコメントを扱うときは、この skil
 - **コードレビューへの返信**：`references/review-replies.md` を読む。
 - **PR・Issue の作成、PR のマージと報告**：`references/creation-and-attribution.md` を読む。
 - **AI が GitHub へコメント・レビュー・Issue・PR を投稿する操作**：`references/creation-and-attribution.md` を読む。
-
-依頼が複数にまたがるときは、該当する reference をすべて読む。
